@@ -1,19 +1,17 @@
 <h1><img src="https://emojis.slackmojis.com/emojis/images/1643514476/4594/blob-wave.gif?1643514476" width="30"/> Hi, I'm Amr</h1>
 
-<p>Software developer from <img src="https://cdn-icons-png.flaticon.com/512/197/197430.png" width="13"/> <b>Ontario, Canada</b>. I build for the web and self-host most of what I run.</p>
+<p>Software engineer from <img src="https://cdn-icons-png.flaticon.com/512/197/197430.png" width="13"/> <b>Ontario, Canada</b>. I build for the web. I run most of my stuff on my homelab, at this point I should call it homeprod lol.</p>
 
 <h3>Problems I deal with</h3>
 <p>
   <img alt="Sass" src="https://img.shields.io/badge/-Sass-CC6699?style=flat&logo=sass&logoColor=white" />
   <img alt="YAML" src="https://img.shields.io/badge/-YAML-CB171E?style=flat&logo=yaml&logoColor=white" />
   <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img alt="Prometheus" src="https://img.shields.io/badge/-Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white" />
   <img alt="HTML5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
   <img alt="Svelte" src="https://img.shields.io/badge/-Svelte-FF3E00?style=flat&logo=svelte&logoColor=white" />
   <img alt="Ubuntu" src="https://img.shields.io/badge/-Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white" />
   <img alt="AWS" src="https://img.shields.io/badge/-AWS-FF9900?style=flat&labelColor=232F3E&logoColor=FF9900" />
   <img alt="Prettier" src="https://img.shields.io/badge/-Prettier-F7B93E?style=flat&logo=prettier&logoColor=black" />
-  <img alt="Plex" src="https://img.shields.io/badge/-Plex-EBAF00?style=flat&logo=plex&logoColor=black" />
   <img alt="Linux" src="https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black" />
   <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
   <img alt="Bash" src="https://img.shields.io/badge/-Bash-4EAA25?style=flat&logo=gnubash&logoColor=white" />
@@ -22,9 +20,7 @@
   <img alt="Puppeteer" src="https://img.shields.io/badge/-Puppeteer-40B5A4?style=flat&logo=puppeteer&logoColor=white" />
   <img alt="FastAPI" src="https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
   <img alt="Networking" src="https://img.shields.io/badge/-Networking-0B7285?style=flat&logo=wireshark&logoColor=white" />
-  <img alt="Jellyfin" src="https://img.shields.io/badge/-Jellyfin-00A4DC?style=flat&logo=jellyfin&logoColor=white" />
   <img alt="Caddy" src="https://img.shields.io/badge/-Caddy-1F88C0?style=flat&logo=caddy&logoColor=white" />
-  <img alt="Nextcloud" src="https://img.shields.io/badge/-Nextcloud-0082C9?style=flat&logo=nextcloud&logoColor=white" />
   <img alt="CSS" src="https://img.shields.io/badge/-CSS-1572B6?style=flat&logo=css&logoColor=white" />
   <img alt="C" src="https://img.shields.io/badge/-C-00599C?style=flat&logo=c&logoColor=white" />
   <img alt="Docker" src="https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white" />
